@@ -22,16 +22,14 @@ I came to code from finance, so SaaS, invoicing and analytics feel like home.
 
 ### What I care about
 
-| | |
-| --- | --- |
-| **Secure by default** | OAuth, 2FA, hardened APIs |
-| **Fast and async** | Queues, workers, live updates |
-| **Tested and shipped** | Pest tests, CI, deploys |
-| **Clean code** | Separation of concerns and clear comments |
+- **Secure by default:** OAuth, 2FA, hardened APIs
+- **Fast and async:** queues, workers, live updates
+- **Tested and shipped:** Pest tests, CI, deploys
+- **Clean code:** separation of concerns and clear comments
 
 ### Stack
 
-| | |
+| Area | Tools |
 | --- | --- |
 | Frontend | React, Next.js, React Native, Tailwind, shadcn/ui |
 | Backend | Laravel, NestJS, Node.js, Express, Inertia |
